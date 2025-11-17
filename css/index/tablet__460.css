@@ -1,0 +1,286 @@
+@media (max-width:480px) {
+
+    html {
+        font-size: 16px;
+    }
+
+    :root {
+        --maxWidth: 460px;
+        --maincolor: #009132;
+        --subcolor: #85C441;
+        --itembgcolor: rgba(133, 196, 65, .1);
+        --gs1: #292929;
+        --gs2: #666666;
+        --gs3: #9F9F9F;
+        --gs4: #D9D9D9;
+        --gs5: #F2F2F2;
+    }
+
+
+
+
+
+
+
+
+    /* 헤더 로고사이즈 */
+    header h1 a img{
+        width: 70%;
+    }
+
+
+
+
+    /* 햄버거 클릭시 폰트수정 */
+    .ham_menu .ham_mainmenu {
+        margin-top: 1rem;
+    }
+
+    .ham_menu .ham_mainmenu .ham_m_tit>a {
+        font-size: 1.25rem;
+    }
+
+    .ham_menu .ham_mainmenu .ham_submenu {
+        margin: 20px 0;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: .85rem 2rem;
+        font-size: 1rem;
+        font-weight: 500;
+    }
+    .ham_menu .ham_close span{
+        font-size: 2rem;
+        color: var(--gs2);
+    }
+
+
+
+
+    /* SECTION 1 hero 슬라이드 */
+    .slide {
+        height: 80vh;
+    }
+
+    /* 슬라이드 이미지 변경 */
+    .s_wrap .slide.s1 {
+        background-image: url(../../imges/phone_banner1.jpg);
+    }
+
+    .s_wrap .slide.s2 {
+        background-image: url(../../imges/phone_banner2.jpg);
+    }
+
+    .s_wrap .slide.s3 {
+        background-image: url(../../imges/phone_banner3.jpg);
+    }
+
+    /* 슬라이드 폰트 수정 */
+    .s_wrap .s_txt {
+        margin-top: 10rem;
+    }
+
+    .s_wrap .s_txt h2 {
+        font-size: 3rem;
+    }
+
+    .s_wrap .s_txt h3 {
+        font-size: 1.6rem;
+    }
+
+    .s_wrap .s_txt p {
+        font-size: 1.2rem;
+    }
+
+
+
+
+    /* 섹션타이틀 */
+    .section_tit {
+        margin-top: 6rem;
+        margin-bottom: 3rem;
+    }
+
+    .section_tit h3 {
+        font-family: "sb_m";
+        font-size: 2.5rem;
+        margin-bottom: .55rem;
+    }
+
+    .section_tit p {
+        font-size: 1rem;
+        font-weight: 600;
+    }
+
+
+
+    /* SECTION 2 썹픽 */
+    #subpick {
+        padding-bottom: 2rem;
+    }
+
+    /* 썹픽_아이템 버튼 */
+    .subpick_itembox .sp_item_btn_wrap {
+        width: calc(((100% - var(--maxWidth)) / 8) + var(--maxWidth));
+    }
+
+    /* 썹픽_아이템 wrap */
+    .subpick_i .subpick_itembox .sp_item_wrap {
+        display: flex;
+        gap: 48px;
+        z-index: 998;
+    }
+
+    /* 썹픽_아이템 */
+    .sp_item_wrap .sp_item {
+        width: 20rem;
+        height: 20rem;
+    }
+
+    .sp_item_wrap .sp_item figure {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .sp_item_wrap .sp_item img {
+        width: 80%;
+    }
+
+    .sp_item_wrap .sp_item h3 {
+        font-size: 1.1rem;
+    } */
+
+
+
+
+
+    /* SECTION 3 howto */
+    #howto {
+        width: 100%;
+        padding-bottom: 6rem;
+    }
+
+    /* howto 슬라이드 */
+    #howto .howto_i .howto_con_wrap .howto_s_wrap .ht_slide img {
+        min-width: 20rem;
+    }
+
+    /* howto 텍스트 */
+    #howto .howto_i .howto_con_wrap .howto_txt{
+        margin: 1.5rem 0;
+        margin-bottom: .5rem;
+    }
+    #howto .howto_i .howto_con_wrap .howto_txt .step h4{
+        font-size: 1.2rem;
+    }
+    #howto .howto_i .howto_con_wrap .howto_txt .step h3{
+        font-size: 1.75rem;
+    }
+    #howto .howto_i .howto_con_wrap .howto_txt .step p{
+        font-size: 1rem;
+    }
+
+
+
+
+    /* SECTION 4  브랜드스토리 */
+    #brand .brand_i {
+        width: 100%;
+        height: 50vh;
+    }
+
+    /* 브랜드스토리 컨텐츠 */
+    #brand .brand_i .brand_con figure {
+        display: none;
+    }
+
+    #brand .brand_i .brand_con {
+        width: 100%;
+        display: block;
+        grid-template-columns: none;
+        margin-left: 0;
+    }
+
+    #brand .brand_i .brand_con .brand_txt {
+        width: 100%;
+        margin-top: 3rem;
+    }
+
+
+
+
+
+    /* SECTION 5 광고영상 무비 */
+    #movie {
+        padding-top: 1rem;
+        padding-bottom: 6rem;
+    }
+    #movie .movie_i iframe{
+        border-radius: 12px;
+    }
+    #movie .movie_i .more {
+        font-size: 1rem;
+    }
+
+
+
+
+
+    /* SECTION 6 뉴스 */
+    #news {
+        padding-bottom: 6rem;
+    }
+
+    /* 이벤트박스 */
+    .n_box.event .e_wrap {
+        display: grid;
+        grid-template-columns: none;
+        grid-template-rows: repeat(3, 1fr);
+        gap: 8px;
+    }
+
+    /* 공지사항 폰트크기 */
+    .n_box.notice .notice_list a strong {
+        font-size: 1rem;
+    }
+
+    .n_box.notice .notice_list a .date {
+        font-size: .9rem;
+    }
+
+
+
+
+    /* 푸터 그리드 수정 */
+    footer .footer_i {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1.5fr .5fr;
+        gap: 32px;
+    }
+
+    .footer_i .f_logo {
+        grid-column: 1/3;
+    }
+
+    .footer_i .fnb:nth-of-type(3) {
+        grid-column: 1/3;
+    }
+
+    /* 푸터 폰트수정 */
+    .fnb .fnb_tit .fnb_sub {
+        font-size: .8rem;
+    }
+
+    /* 푸터 아이콘 플렉스 수정 */
+    .fnb .fnb_tit .fnb_sub.row .fnb_sub_tit {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 2px;
+        margin-bottom: 4px;
+    }
+    
+
+
+}

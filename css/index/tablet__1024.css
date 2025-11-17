@@ -1,0 +1,56 @@
+@media (max-width:1024px) {
+
+    html {
+        font-size: 14px;
+    }
+
+    :root {
+        --maxWidth: 960px;
+        --maincolor: #009132;
+        --subcolor: #85C441;
+        --itembgcolor: rgba(133, 196, 65, .1);
+        --gs1: #292929;
+        --gs2: #666666;
+        --gs3: #9F9F9F;
+        --gs4: #D9D9D9;
+        --gs5: #F2F2F2;
+    }
+
+
+    /* howto 슬라이드 */
+    #howto .howto_i .howto_con_wrap .howto_s_wrap .ht_slide img {
+        min-width: 30rem;
+    }
+
+
+    /* 이벤트박스 */
+    .n_box.event .e_wrap{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+    }
+    .n_box.event .e_wrap .e_item p{
+        font-size: 1.25rem;
+    }
+
+    /* 공지사항박스 */
+    .n_box.notice .notice_list a .nl_tit{
+        display: flex;
+        flex-direction: column;
+    }
+    .n_box.notice .notice_list a .date{
+        margin-left: 0;
+        margin-top: 4px;
+    }
+
+
+
+    /* 푸터 */
+    footer .footer_i {
+        grid-template-columns: 3fr 2.5fr 1.5fr 1.5fr 1fr;
+    }
+
+    .fnb .fnb_tit .fnb_sub.row.guide {
+        flex-direction: column;
+    }
+}

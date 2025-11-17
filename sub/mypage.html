@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>써브웨이 마이페이지</title>
+
+
+    <!-- css 스타일 -->
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/font.css">
+    <link rel="stylesheet" href="../css/mypage/mypage.css">
+
+
+    <!-- 구글아이콘 -->
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <!-- 폰트어썸 -->
+    <script src="https://kit.fontawesome.com/7a320d9b5d.js" crossorigin="anonymous"></script>
+
+
+
+</head>
+
+<body>
+
+    <!-- SECTION 1 hero-->
+    <section id="hero">
+
+        <!-- 헤더 -->
+        <header>
+
+            <div class="header_i">
+                <h1>
+                    <a href="./index.html"><img src="./imges/Subway-Logo_white.png" alt="logo"></a>
+                </h1>
+
+                <!-- 드롭다운 -->
+                <nav>
+                    <ul class="mainmenu">
+                        <li class="m_tit">
+                            <a href="#">메뉴소개</a>
+                            <div class="sub_wrap">
+                                <ul class="submenu">
+                                    <li><a href="#">샌드위치</a></li>
+                                    <li><a href="#">랩·기타</a></li>
+                                    <li><a href="#">샐러드</a></li>
+                                    <li><a href="#">사이드·음료</a></li>
+                                    <li><a href="#">단체메뉴</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="m_tit">
+                            <a href="#">이용방법</a>
+                            <div class="sub_wrap">
+                                <ul class="submenu">
+                                    <li><a href="#">써브웨이 이용방법</a></li>
+                                    <li><a href="#">신선한 재료 소개</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="m_tit">
+                            <a href="#">새소식</a>
+                            <div class="sub_wrap">
+                                <ul class="submenu">
+                                    <li><a href="#">이벤트·프로모션</a></li>
+                                    <li><a href="#">뉴스·공지사항</a></li>
+                                    <li><a href="#">광고영상</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="m_tit">
+                            <a href="#">브랜드</a>
+                            <div class="sub_wrap">
+                                <ul class="submenu">
+                                    <li><a href="#">써브웨이 스토리</a></li>
+                                    <li><a href="#">써브웨이 가치</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="m_tit">
+                            <a href="#">가맹정보</a>
+                            <div class="sub_wrap">
+                                <ul class="submenu">
+                                    <li><a href="#">프랜차이즈 안내</a></li>
+                                    <li><a href="#">가맹 F&Q</a></li>
+                                    <li><a href="#">가맹신청·문의</a></li>
+                                    <li><a href="#">지사안내</a></li>
+                                    <li><a href="#">사업설명회</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                    </ul>
+
+                    <!-- 헤더 bg -->
+                    <div class="h_bg"></div>
+                    <!-- //헤더 bg -->
+
+                </nav>
+                <!-- 드롭다운 -->
+
+                <!-- 계정 -->
+                <div class="user">
+                    <a href="#">
+                        <span class="material-symbols-rounded">
+                            account_circle
+                        </span>
+                    </a>
+                    <p>로그아웃</p>
+                </div>
+
+                <!-- 검색 -->
+                <div class="search">
+                    <span class="material-symbols-rounded">
+                        search
+                    </span>
+                </div>
+
+                <!-- 햄버거 -->
+                <div class="ham">
+                    <div class="ham_i">
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                    </div>
+                </div>
+
+                <!-- 햄버거 클릭시 -->
+                <!-- <div class="ham_menu">
+                    <div class="ham_close">
+                        <span class="material-symbols-rounded">
+                            close
+                            </span>
+                    </div>
+
+                    <ul class="ham_mainmenu">
+                        <li class="ham_m_tit">
+                            <a href="#">메뉴소개</a>
+                                <ul class="ham_submenu">
+                                    <li><a href="#">샌드위치</a></li>
+                                    <li><a href="#">랩·기타</a></li>
+                                    <li><a href="#">샐러드</a></li>
+                                    <li><a href="#">사이드·음료</a></li>
+                                    <li><a href="#">단체메뉴</a></li>
+                                </ul>
+                        </li>
+                        <li class="ham_m_tit">
+                            <a href="#">이용방법</a>
+                                <ul class="ham_submenu">
+                                    <li><a href="#">써브웨이 이용방법</a></li>
+                                    <li><a href="#">신선한 재료 소개</a></li>
+                                </ul>
+                        </li>
+                        <li class="ham_m_tit">
+                            <a href="#">새소식</a>
+                                <ul class="ham_submenu">
+                                    <li><a href="#">이벤트·프로모션</a></li>
+                                    <li><a href="#">뉴스·공지사항</a></li>
+                                    <li><a href="#">광고영상</a></li>
+                                </ul>
+                        </li>
+                        <li class="ham_m_tit">
+                            <a href="#">브랜드</a>
+                                <ul class="ham_submenu">
+                                    <li><a href="#">써브웨이 스토리</a></li>
+                                    <li><a href="#">써브웨이 가치</a></li>
+                                </ul>
+                        </li>
+                        <li class="ham_m_tit">
+                            <a href="#">가맹정보</a>
+                                <ul class="ham_submenu">
+                                    <li><a href="#">프랜차이즈 안내</a></li>
+                                    <li><a href="#">가맹 F&Q</a></li>
+                                    <li><a href="#">가맹신청·문의</a></li>
+                                    <li><a href="#">지사안내</a></li>
+                                    <li><a href="#">사업설명회</a></li>
+                                </ul>
+                        </li>
+                    </ul>
+                </div> -->
+
+            </div>
+
+        </header>
+
+
+
+        <!-- 메인 -->
+        <div class="main">
+            <div class="main_i">
+
+
+                <!-- 타이틀 -->
+                <h2 class="hero_main_tit">My Page</h2>
+
+
+                <!-- 내 정보 -->
+                <div class="myinfo">
+
+                    <!-- 유저프로필 -->
+                    <div class="myinfo_user_profile">
+                        <!-- 유저사진 -->
+                        <div class="myinfo_user_photo"></div>
+                        <!-- 유저이름 / 아이디 -->
+                        <div class="myinfo_user_info">
+                            <div class="myinfo_user_info_name">
+                                <h4>서배희님</h4>
+                                <span class="material-symbols-outlined">
+                                    person_edit
+                                </span>
+                            </div>
+                            <div class="myinfo_user_info_id">
+                                imsub@subway.com
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 유저스탯 -->
+                    <div class="myinfo_user_stat">
+                        <!-- 유저머니 -->
+                        <div class="myinfo_user_money">
+                            <!-- 포인트 -->
+                            <div class="moneyitem point">
+                                <h5>3,562</h5>
+                                <p>썹 포인트</p>
+                            </div>
+                            <!-- 쿠폰 -->
+                            <div class="moneyitem coupon">
+                                <h5>1</h5>
+                                <p>쿠폰</p>
+                            </div>
+                            <!-- 선물함 -->
+                            <div class="moneyitem pre">
+                                <h5>1</h5>
+                                <p>선물함</p>
+                            </div>
+                        </div>
+
+                        <!-- 유저카드 -->
+                        <div class="myinfo_user_card">
+                            <div class="user_card_label">
+                                <wa-icon name="credit-card" variant="regular"></wa-icon>
+                                <p>썹 카드</p>
+                            </div>
+                            <div class="user_card_won">
+                                <h5>5,000원</h5>
+                                <div class="user_card_won_charge">충전하기</div>
+                            </div>
+                        </div>
+                        <!-- 모바일상품권등록 -->
+                        <div class="myinfo_user_mo">모바일 상품권 등록 </div>
+                    </div>
+
+                    <!-- 최근 주문한 상품 -->
+                    <div class="myinfo_user_recent">
+                        <p>최근 주문한 제품</p>
+                        <figure><img src="../imges/sandwich/이탈리안비엠티.png" alt="bmt"></figure>
+                        <div class="myinfo_user_recent_info">
+                            <div class="myinfo_user_recent_name">
+                                <h4>이탈리안비엠티</h4>
+                                <p>MY SUB</p>
+                            </div>
+                            <div class="myinfo_user_recent_store">
+                                <p>대구반월당점</p>
+                                <wa-icon name="star" variant="regular"></wa-icon>
+                                <wa-icon name="star"></wa-icon>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+
+    </section>
+    <!-- //SECTION 1 hero-->
+
+
+
+
+
+
+    <!-- 햄버거 클릭시 -->
+    <div class="ham_menu">
+        <div class="ham_close">
+            <span class="material-symbols-rounded">
+                close
+            </span>
+        </div>
+
+        <ul class="ham_mainmenu">
+            <li class="ham_m_tit">
+                <a href="#">메뉴소개</a>
+                <ul class="ham_submenu">
+                    <li><a href="#">샌드위치</a></li>
+                    <li><a href="#">랩·기타</a></li>
+                    <li><a href="#">샐러드</a></li>
+                    <li><a href="#">사이드·음료</a></li>
+                    <li><a href="#">단체메뉴</a></li>
+                </ul>
+            </li>
+            <li class="ham_m_tit">
+                <a href="#">이용방법</a>
+                <ul class="ham_submenu">
+                    <li><a href="#">써브웨이 이용방법</a></li>
+                    <li><a href="#">신선한 재료 소개</a></li>
+                </ul>
+            </li>
+            <li class="ham_m_tit">
+                <a href="#">새소식</a>
+                <ul class="ham_submenu">
+                    <li><a href="#">이벤트·프로모션</a></li>
+                    <li><a href="#">뉴스·공지사항</a></li>
+                    <li><a href="#">광고영상</a></li>
+                </ul>
+            </li>
+            <li class="ham_m_tit">
+                <a href="#">브랜드</a>
+                <ul class="ham_submenu">
+                    <li><a href="#">써브웨이 스토리</a></li>
+                    <li><a href="#">써브웨이 가치</a></li>
+                </ul>
+            </li>
+            <li class="ham_m_tit">
+                <a href="#">가맹정보</a>
+                <ul class="ham_submenu">
+                    <li><a href="#">프랜차이즈 안내</a></li>
+                    <li><a href="#">가맹 F&Q</a></li>
+                    <li><a href="#">가맹신청·문의</a></li>
+                    <li><a href="#">지사안내</a></li>
+                    <li><a href="#">사업설명회</a></li>
+                </ul>
+            </li>
+        </ul>
+    </div>
+
+
+
+
+
+
+    <!-- SECTION 2 마이_취향 -->
+    <section id="my_fav">
+
+        <div class="my_fav_i">
+
+            <!-- 마이썹 -->
+            <div class="mysub">
+
+                <!-- 마이썹 섹션타이틀 -->
+                <div class="section_tit" data-aos="fade-down">
+                    <h3>My sub</h3>
+                    <p>내가 좋아하는 것들로만, 마이썹!</p>
+                </div>
+
+                <!-- 마이썹 컨텐츠 -->
+                <div class="mysub_i">
+                    <!-- 마이썹 메뉴 이름 -->
+                    <div class="mysub_menu_name">
+                        <button type="button" class="mysub_btn left">
+                            <span class="material-symbols-rounded">
+                                chevron_left
+                            </span>
+                        </button>
+                        <h4>로티세리 바비큐 치킨</h4>
+                        <button type="button" class="mysub_btn right">
+                            <span class="material-symbols-rounded">
+                                chevron_right
+                            </span>
+                        </button>
+                    </div>
+
+                    <!-- 마이썹 메뉴 디테일 -->
+                    <div class="mysub_menu_detail">
+                        <!-- 마이썹 메뉴 디테일 이미지 -->
+                        <figure>
+                            <img src="../imges/sandwich/로티세리바비큐치킨.png" alt="bbqchicken">
+                        </figure>
+                        <!-- 마이썹 메뉴 디테일 설명 -->
+                        <div class="mysub_menu_detail_txt">
+                            <!-- 기본선택 -->
+                            <div class="mysub_menu_detail_basic">
+                                <div class="mysub_menu_detail_tit">
+                                    <h4>기본선택</h4>
+                                    <wa-icon name="heart"></wa-icon>
+                                </div>
+                                <div class="mysub_menu_detail_option">
+                                    15cm, 쿠키 음료 세트 <br>
+                                    토스팅, 화이트 <br>
+                                    아메리칸치즈 <br>
+                                    양상추, 토마토, 오이, 양파, 피클, 올리브 <br>
+                                    랜치, 스위트어니언, 허니머스타드
+                                </div>
+                            </div>
+
+                            <!-- 추가선택 -->
+                            <div class="mysub_menu_detail_add">
+                                <div class="mysub_menu_detail_tit">
+                                    <h4>추가선택</h4>
+                                </div>
+                                <div class="mysub_menu_detail_option">
+                                    에그마요, 페퍼로니, 베이컨, 아보카도
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+
+
+
+            <!-- 마이플레이스 -->
+            <div class="myplace">
+
+                <!-- 마이플레이스 섹션타이틀 -->
+                <div class="section_tit" data-aos="fade-down">
+                    <h3>My place</h3>
+                    <p>자주 찾는 매장 리스트</p>
+                </div>
+
+                <!-- 마이플레이스 컨텐츠 -->
+                <div class="myplace_i">
+
+                    <!-- 마이플레이스 박스 wrap -->
+                    <div class="myplace_box_wrap">
+
+                        <!-- 마이플레이스 박스 1 : 대구반월당점 -->
+                        <div class="myplace_box">
+
+                            <!-- 마이플레이스 박스타이틀 -->
+                            <div class="myplace_box_tit">
+                                <div class="myplace_box_tit_store">
+                                    <div class="myplace_store_name">
+                                        <h4>대구반월당점</h4>
+                                        <div class="myplace_store_name_label">최근이용</div>
+                                    </div>
+                                    <div class="myplace_store_address">
+                                        대구광역시 중구 달구벌대로 2076
+                                    </div>
+                                </div>
+                                <!-- 별 -->
+                                <wa-icon name="star"></wa-icon>
+                            </div>
+
+                            <!-- 마이플레이스 시간 / 번호 -->
+                            <div class="myplace_box_info">
+                                <div class="myplace_box_info_time">
+                                    <span class="info_tit">운영시간</span>
+                                    <span>08:00 - 22:00</span>
+                                </div>
+                                <div class="myplace_box_info_call">
+                                    <span class="info_tit">전화번호</span>
+                                    <span>070-4122-0077</span>
+                                </div>
+                            </div>
+
+                            <!-- 마이플레이스 라벨박스 -->
+                            <div class="myplace_box_labelbox">
+                                <div class="myplace_box_label">방문포장/매장식사</div>
+                                <div class="myplace_box_label">배달</div>
+                                <div class="myplace_box_label">단체주문</div>
+                                <div class="myplace_box_label">그릴드랩</div>
+                            </div>
+
+                        </div>
+
+                        <!-- 마이플레이스 박스 2 : 대구동성로점 -->
+                        <div class="myplace_box">
+
+                            <!-- 마이플레이스 박스타이틀 -->
+                            <div class="myplace_box_tit">
+                                <div class="myplace_box_tit_store">
+                                    <div class="myplace_store_name">
+                                        <h4>대구동성로점</h4>
+                                    </div>
+                                    <div class="myplace_store_address">
+                                        대구광역시 중구 국채보상로 598
+                                    </div>
+                                </div>
+                                <!-- 별 -->
+                                <wa-icon name="star"></wa-icon>
+                            </div>
+
+                            <!-- 마이플레이스 시간 / 번호 -->
+                            <div class="myplace_box_info">
+                                <div class="myplace_box_info_time">
+                                    <span class="info_tit">운영시간</span>
+                                    <span>08:00 - 23:59</span>
+                                </div>
+                                <div class="myplace_box_info_call">
+                                    <span class="info_tit">전화번호</span>
+                                    <span>053-255-6841</span>
+                                </div>
+                            </div>
+
+                            <!-- 마이플레이스 라벨박스 -->
+                            <div class="myplace_box_labelbox">
+                                <div class="myplace_box_label">방문포장/매장식사</div>
+                                <div class="myplace_box_label">배달</div>
+                                <div class="myplace_box_label">단체주문</div>
+                                <div class="myplace_box_label">시그니처랩</div>
+                            </div>
+
+                        </div>
+
+                        <!-- 마이플레이스 박스 3 : 대구동성로2호점 -->
+                        <div class="myplace_box">
+
+                            <!-- 마이플레이스 박스타이틀 -->
+                            <div class="myplace_box_tit">
+                                <div class="myplace_box_tit_store">
+                                    <div class="myplace_store_name">
+                                        <h4>대구동성로2호점</h4>
+                                    </div>
+                                    <div class="myplace_store_address">
+                                        대구광역시 중구 동성로 6길 42
+                                    </div>
+                                </div>
+                                <!-- 별 -->
+                                <wa-icon name="star"></wa-icon>
+                            </div>
+
+                            <!-- 마이플레이스 시간 / 번호 -->
+                            <div class="myplace_box_info">
+                                <div class="myplace_box_info_time">
+                                    <span class="info_tit">운영시간</span>
+                                    <span>08:00 - 22:00</span>
+                                </div>
+                                <div class="myplace_box_info_call">
+                                    <span class="info_tit">전화번호</span>
+                                    <span>053-253-7801</span>
+                                </div>
+                            </div>
+
+                            <!-- 마이플레이스 라벨박스 -->
+                            <div class="myplace_box_labelbox">
+                                <div class="myplace_box_label">방문포장/매장식사</div>
+                                <div class="myplace_box_label">배달</div>
+                                <div class="myplace_box_label">단체주문</div>
+                                <div class="myplace_box_label">시그니처랩</div>
+                            </div>
+
+                        </div>
+
+                        <!-- 마이플레이스 박스 4 : 대구교대점 -->
+                        <div class="myplace_box">
+
+                            <!-- 마이플레이스 박스타이틀 -->
+                            <div class="myplace_box_tit">
+                                <div class="myplace_box_tit_store">
+                                    <div class="myplace_store_name">
+                                        <h4>대구교대점</h4>
+                                    </div>
+                                    <div class="myplace_store_address">
+                                        대구광역시 남구 중앙대로 243
+                                    </div>
+                                </div>
+                                <!-- 별 -->
+                                <wa-icon name="star"></wa-icon>
+                            </div>
+
+                            <!-- 마이플레이스 시간 / 번호 -->
+                            <div class="myplace_box_info">
+                                <div class="myplace_box_info_time">
+                                    <span class="info_tit">운영시간</span>
+                                    <span>08:00 - 23:00</span>
+                                </div>
+                                <div class="myplace_box_info_call">
+                                    <span class="info_tit">전화번호</span>
+                                    <span>053-622-6348</span>
+                                </div>
+                            </div>
+
+                            <!-- 마이플레이스 라벨박스 -->
+                            <div class="myplace_box_labelbox">
+                                <div class="myplace_box_label">방문포장/매장식사</div>
+                                <div class="myplace_box_label">배달</div>
+                                <div class="myplace_box_label">단체주문</div>
+                                <div class="myplace_box_label">그릴드랩</div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                    <!-- 더보기 -->
+                    <div class="myplace_more">
+                        <a href="#">더보기<span class="material-symbols-rounded">chevron_right
+                            </span></a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+    <!-- //SECTION 2 마이_취향 -->
+
+
+
+
+
+
+    <!-- SECTION 3 마이_주문내역 -->
+    <section id="my_order">
+        <div class="my_order_i">
+
+            <!-- 마이_주문내역 섹션타이틀 -->
+            <div class="section_tit" data-aos="fade-down">
+                <h3>Order list</h3>
+                <p>최근 주문 내역 확인하기</p>
+            </div>
+
+            <!-- 마이_주문내역 컨텐츠 -->
+            <div class="my_order_wrap">
+                <!-- 마이_주문내역 아이템박스 -->
+                <div class="my_order_itembox">
+
+                    <!-- 아이템 1 : 로티세리바비큐치킨 -->
+                    <div class="my_order_item">
+                        <!-- 아이템_메뉴정보 -->
+                        <div class="my_order_item_menu">
+                            <div class="my_order_item_menu_name">
+                                <div class="my_order_item_menu_label">MY SUB</div>
+                                로티세리 바비큐 치킨
+                            </div>
+                            <figure>
+                                <img src="../imges/sandwich/로티세리바비큐치킨.png" alt="bbqchicken">
+                            </figure>
+                            <div class="my_order_item_menu_status">
+                                <span>픽업완료</span>
+                                <span class="date">2025.08.19 08:20</span>
+                            </div>
+                        </div>
+                        <!-- 아이템_옵션정보 -->
+                        <div class="my_order_item_option">
+                            <div class="my_order_item_option_click">
+                                옵션
+                                <span class="material-symbols-rounded">
+                                    keyboard_arrow_up
+                                </span>
+                            </div>
+
+                            <div class="my_order_item_option_detail">
+                                <p>
+                                    15cm, 쿠키 음료 세트 <br>
+                                    토스팅, 화이트 <br>
+                                    아메리칸치즈 <br>
+                                    양상추, 토마토, 오이, 양파, 피클, 올리브 <br>
+                                    랜치, 스위트어니언, 허니머스타드 <br>
+                                    에그마요, 페퍼로니, 베이컨, 아보카도 추가
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 아이템 2 : 토시비프 -->
+                    <div class="my_order_item">
+                        <!-- 아이템_메뉴정보 -->
+                        <div class="my_order_item_menu">
+                            <div class="my_order_item_menu_name">
+                                토시 비프
+                            </div>
+                            <figure>
+                                <img src="../imges/sandwich/토시비프.png" alt="tosshi">
+                            </figure>
+                            <div class="my_order_item_menu_status">
+                                <span>픽업완료</span>
+                                <span class="date">2025.08.11 08:47</span>
+                            </div>
+                        </div>
+                        <!-- 아이템_옵션정보 -->
+                        <div class="my_order_item_option">
+                            <div class="my_order_item_option_click">
+                                옵션
+                                <span class="material-symbols-rounded">
+                                    keyboard_arrow_up
+                                </span>
+                            </div>
+
+                            <div class="my_order_item_option_detail">
+                                <p>
+                                    15cm, 웨지 음료 세트 <br>
+                                    토스팅, 화이트 <br>
+                                    아메리칸치즈 <br>
+                                    양상추, 토마토, 오이, 피망(파프리카), 양파, 올리브 <br>
+                                    랜치, 스위트어니언 <br>
+                                    터키 베이컨 추가
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 아이템 3 : 터키베이컨아보카도 -->
+                    <div class="my_order_item">
+                        <!-- 아이템_메뉴정보 -->
+                        <div class="my_order_item_menu">
+                            <div class="my_order_item_menu_name">
+                                <div class="my_order_item_menu_label">MY SUB</div>
+                                터키 베이컨 아보카도
+                            </div>
+                            <figure>
+                                <img src="../imges/sandwich/터키베이컨아보카도.png" alt="tkybcnavo">
+                            </figure>
+                            <div class="my_order_item_menu_status">
+                                <span>픽업완료</span>
+                                <span class="date">2025.08.07 12:02</span>
+                            </div>
+                        </div>
+                        <!-- 아이템_옵션정보 -->
+                        <div class="my_order_item_option">
+                            <div class="my_order_item_option_click">
+                                옵션
+                                <span class="material-symbols-rounded">
+                                    keyboard_arrow_up
+                                </span>
+                            </div>
+
+                            <div class="my_order_item_option_detail">
+                                <p>
+                                    15cm, 쿠키 음료 세트 <br>
+                                    토스팅, 위트 <br>
+                                    모차렐라치즈 <br>
+                                    양상추, 토마토, 오이, 피망(파프리카), 양파 <br>
+                                    스위트어니언, 마요네즈 <br>
+                                    에그슬라이스, 터키 추가
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 아이템 4 : 로티세리바비큐치킨 -->
+                    <div class="my_order_item">
+                        <!-- 아이템_메뉴정보 -->
+                        <div class="my_order_item_menu">
+                            <div class="my_order_item_menu_name">
+                                <div class="my_order_item_menu_label">MY SUB</div>
+                                로티세리 바비큐 치킨
+                            </div>
+                            <figure>
+                                <img src="../imges/sandwich/로티세리바비큐치킨.png" alt="bbqchicken">
+                            </figure>
+                            <div class="my_order_item_menu_status">
+                                <span>픽업완료</span>
+                                <span class="date">2025.08.19 08:20</span>
+                            </div>
+                        </div>
+                        <!-- 아이템_옵션정보 -->
+                        <div class="my_order_item_option">
+                            <div class="my_order_item_option_click">
+                                옵션
+                                <span class="material-symbols-rounded">
+                                    keyboard_arrow_up
+                                </span>
+                            </div>
+
+                            <div class="my_order_item_option_detail">
+                                <p>
+                                    15cm, 쿠키 음료 세트 <br>
+                                    토스팅, 화이트 <br>
+                                    아메리칸치즈 <br>
+                                    양상추, 토마토, 오이, 양파, 피클, 올리브 <br>
+                                    랜치, 스위트어니언, 허니머스타드 <br>
+                                    에그마요, 페퍼로니, 베이컨, 아보카도 추가
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+    <!-- //SECTION 3 마이_주문내역 -->
+
+
+
+
+
+
+    <!-- SECTION 4 마이_선물함 -->
+     <section id="my_present">
+        <div class="my_present_i">
+
+            <!-- 마이_선물함 섹션타이틀 -->
+            <div class="section_tit" data-aos="fade-down">
+                <h3>Present list</h3>
+                <p>소중한 마음을 특별하게</p>
+            </div>
+
+
+            <!-- 마이_선물함 컨텐츠 -->
+             <div class="my_present_wrap">
+
+                <!-- 내가받은선물함 -->
+                 <div class="my_present_box rec">
+                    <h4>내가 받은 선물함</h4>
+
+                    <!-- 내가받은선물함 wrap -->
+                    <div class="my_present_box_item_wrap">
+
+                        <!-- 선물 item : 1 -->
+                        <div class="my_present_item">
+                            <figure>
+                                <img src="../imges/sandwich/이탈리안비엠티.png" alt="bmt">
+                            </figure>
+                            <div class="my_present_item_txt">
+                                <div class="my_present_item_txt_tit">
+                                    <p>이탈리안 비엠티</p>
+                                    <span>쿠키 음료 세트</span>
+                                </div>
+                                <div class="my_present_item_txt_who">
+                                    from. 선주희
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 선물 item : 2 -->
+                        <div class="my_present_item">
+                            <figure>
+                                <img src="../imges/sandwich/에그마요.png" alt="eggmayo">
+                            </figure>
+                            <div class="my_present_item_txt">
+                                <div class="my_present_item_txt_tit">
+                                    <p>에그마요</p>
+                                    <span>쿠키 음료 세트</span>
+                                </div>
+                                <div class="my_present_item_txt_who">
+                                    from. 김주연
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 선물 item : 3 -->
+                        <div class="my_present_item">
+                            <figure>
+                                <img src="../imges/sandwich/스테이크&치즈.png" alt="steakncheese">
+                            </figure>
+                            <div class="my_present_item_txt">
+                                <div class="my_present_item_txt_tit">
+                                    <p>스테이크&치즈</p>
+                                    <span>웨지 음료 세트</span>
+                                </div>
+                                <div class="my_present_item_txt_who">
+                                    from. 마의섭
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 선물 item : 4 -->
+                        <div class="my_present_item">
+                            <figure>
+                                <img src="../imges/sandwich/로스트치킨.png" alt="rstchicken">
+                            </figure>
+                            <div class="my_present_item_txt">
+                                <div class="my_present_item_txt_tit">
+                                    <p>로스트 치킨</p>
+                                    <span>단품</span>
+                                </div>
+                                <div class="my_present_item_txt_who">
+                                    from. 이현지
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 선물 item : 5 -->
+                        <div class="my_present_item">
+                            <figure>
+                                <img src="../imges/sandwich/이탈리안비엠티.png" alt="bmt">
+                            </figure>
+                            <div class="my_present_item_txt">
+                                <div class="my_present_item_txt_tit">
+                                    <p>이탈리안 비엠티</p>
+                                    <span>쿠키 음료 세트</span>
+                                </div>
+                                <div class="my_present_item_txt_who">
+                                    from. 선주희
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+                 </div>
+
+
+                <!-- 다른사람에게준선물 -->
+                <div class="my_present_box give">
+                    <h4>다른 사람에게 준 선물</h4>
+
+                    <!-- 다른사람에게준선물 wrap -->
+                    <div class="my_present_box_item_wrap">
+
+                        <!-- 선물 item : 1 -->
+                        <div class="my_present_item">
+                            <figure>
+                                <img src="../imges/sandwich/터키베이컨아보카도.png" alt="tkybcnavo">
+                            </figure>
+                            <div class="my_present_item_txt">
+                                <div class="my_present_item_txt_tit">
+                                    <p>터키 베이컨 아보카도</p>
+                                    <span>쿠키 음료 세트</span>
+                                </div>
+                                <div class="my_present_item_txt_who">
+                                    to. 선주희
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 선물 item : 2 -->
+                        <div class="my_present_item">
+                            <figure>
+                                <img src="../imges/sandwich/쉬림프에그마요.png" alt="srmpeggmayo">
+                            </figure>
+                            <div class="my_present_item_txt">
+                                <div class="my_present_item_txt_tit">
+                                    <p>쉬림프 에그마요</p>
+                                    <span>쿠키 음료 세트</span>
+                                </div>
+                                <div class="my_present_item_txt_who">
+                                    to. 김주연
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                 </div>
+                 
+
+             </div>
+
+        </div>
+     </section>
+    <!-- //SECTION 4 마이_선물함 -->
+
+
+
+
+</body>
+
+</html>

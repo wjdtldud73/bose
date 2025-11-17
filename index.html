@@ -1,0 +1,854 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>써브웨이</title>
+
+    <!-- css 스타일 -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/font.css">
+    <link rel="stylesheet" href="./css/index/mainstyle.css">
+    <!-- 타블렛 사이즈 -->
+     <link rel="stylesheet" href="./css/index/tablet__1200.css">
+     <link rel="stylesheet" href="./css/index/tablet__1024.css">
+     <link rel="stylesheet" href="./css/index/tablet__768.css">
+     <link rel="stylesheet" href="./css/index/tablet__460.css">
+    <!-- 폰 모바일 사이즈 -->
+     <link rel="stylesheet" href="./css/index/phone__375.css">
+
+    <!-- 구글아이콘 -->
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <!-- 폰트어썸 -->
+    <script src="https://kit.fontawesome.com/7a320d9b5d.js" crossorigin="anonymous"></script>
+
+    <!-- js 스크립트 -->
+    <script src="./script/jquery-3.7.1.min.js"></script>
+    <script src="./script/jquery-ui.min.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css"> 
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="./script/main.js"></script>
+
+</head>
+
+<body>
+
+    <!-- SECTION 1 hero-->
+    <section id="hero">
+
+        <!-- 헤더 -->
+        <header>
+
+            <div class="header_i">
+                <h1>
+                    <a href="./index.html"><img src="./imges/Subway-Logo_white.png" alt="logo"></a>
+                </h1>
+
+                <!-- 드롭다운 -->
+                <nav>
+                    <ul class="mainmenu">
+                        <li class="m_tit">
+                            <a href="#">메뉴소개</a>
+                            <div class="sub_wrap">
+                                <ul class="submenu">
+                                    <li><a href="#">샌드위치</a></li>
+                                    <li><a href="#">랩·기타</a></li>
+                                    <li><a href="#">샐러드</a></li>
+                                    <li><a href="#">사이드·음료</a></li>
+                                    <li><a href="#">단체메뉴</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="m_tit">
+                            <a href="#">이용방법</a>
+                            <div class="sub_wrap">
+                                <ul class="submenu">
+                                    <li><a href="#">써브웨이 이용방법</a></li>
+                                    <li><a href="#">신선한 재료 소개</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="m_tit">
+                            <a href="#">새소식</a>
+                            <div class="sub_wrap">
+                                <ul class="submenu">
+                                    <li><a href="#">이벤트·프로모션</a></li>
+                                    <li><a href="#">뉴스·공지사항</a></li>
+                                    <li><a href="#">광고영상</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="m_tit">
+                            <a href="#">브랜드</a>
+                            <div class="sub_wrap">
+                                <ul class="submenu">
+                                    <li><a href="#">써브웨이 스토리</a></li>
+                                    <li><a href="#">써브웨이 가치</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li class="m_tit">
+                            <a href="#">가맹정보</a>
+                            <div class="sub_wrap">
+                                <ul class="submenu">
+                                    <li><a href="#">프랜차이즈 안내</a></li>
+                                    <li><a href="#">가맹 F&Q</a></li>
+                                    <li><a href="#">가맹신청·문의</a></li>
+                                    <li><a href="#">지사안내</a></li>
+                                    <li><a href="#">사업설명회</a></li>
+                                </ul>
+                            </div>
+                        </li>
+                    </ul>
+
+                    <!-- 헤더 bg -->
+                    <div class="h_bg"></div>
+                    <!-- //헤더 bg -->
+
+                </nav>
+                <!-- 드롭다운 -->
+
+                <!-- 계정 -->
+                <div class="user">
+                    <a href="#">
+                        <span class="material-symbols-rounded">
+                            account_circle
+                        </span>
+                    </a>
+                    <p>로그아웃</p>
+                </div>
+
+                <!-- 검색 -->
+                <div class="search">
+                    <span class="material-symbols-rounded">
+                        search
+                    </span>
+                </div>
+
+                <!-- 햄버거 -->
+                <div class="ham">
+                    <div class="ham_i">
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                        <div class="bar"></div>
+                    </div>
+                 </div>
+
+            </div>
+
+        </header>
+        <!-- //헤더 -->
+
+
+
+
+
+        <!-- 슬라이드 -->
+        <div class="s_wrap">
+            <a href="#" class="slide s1">
+                <div class="s_txt" data-aos="fade-up" data-aos-anchor-placement="top-bottom"
+                data-aos-duration="1000">
+                    <h2>오늘을 든든하게</h2>
+                    <h3>써브웨이 오늘의 수프</h3>
+                    <p>샌드위치와 함께 세트로 즐겨보세요!</p>
+                </div>
+            </a>
+            <a href="#" class="slide s2">
+                <div class="s_txt" data-aos="fade-up" data-aos-anchor-placement="top-bottom"
+                data-aos-duration="1000">
+                    <h2>민초러버들 주목!</h2>
+                    <h3>민트초코쿠키 출시</h3>
+                    <p>상큼하고 달콤한 맛을 즐겨보세요!</p>
+                </div>
+            </a>
+            <a href="#" class="slide s3">
+                <div class="s_txt" data-aos="fade-up" data-aos-anchor-placement="top-bottom"
+                data-aos-duration="1000">
+                    <h2>첫 주문 이벤트</h2>
+                    <h3>Welcome to SUBWAY!</h3>
+                    <p>신규회원 첫 주문시 포인트를 드려요!</p>
+                </div>
+            </a>
+        </div>
+        <!-- //슬라이드 -->
+
+    </section>
+    <!-- //SECTION 1 hero-->
+
+
+
+
+
+
+     <!-- 햄버거 클릭시 -->
+     <div class="ham_menu">
+        
+        <ul class="ham_mainmenu">
+            <li class="ham_m_tit">
+                <a href="#">메뉴소개</a>
+                    <ul class="ham_submenu">
+                        <li><a href="#">샌드위치</a></li>
+                        <li><a href="#">랩·기타</a></li>
+                        <li><a href="#">샐러드</a></li>
+                        <li><a href="#">사이드·음료</a></li>
+                        <li><a href="#">단체메뉴</a></li>
+                    </ul>
+            </li>
+            <li class="ham_m_tit">
+                <a href="#">이용방법</a>
+                    <ul class="ham_submenu">
+                        <li><a href="#">써브웨이 이용방법</a></li>
+                        <li><a href="#">신선한 재료 소개</a></li>
+                    </ul>
+            </li>
+            <li class="ham_m_tit">
+                <a href="#">새소식</a>
+                    <ul class="ham_submenu">
+                        <li><a href="#">이벤트·프로모션</a></li>
+                        <li><a href="#">뉴스·공지사항</a></li>
+                        <li><a href="#">광고영상</a></li>
+                    </ul>
+            </li>
+            <li class="ham_m_tit">
+                <a href="#">브랜드</a>
+                    <ul class="ham_submenu">
+                        <li><a href="#">써브웨이 스토리</a></li>
+                        <li><a href="#">써브웨이 가치</a></li>
+                    </ul>
+            </li>
+            <li class="ham_m_tit">
+                <a href="#">가맹정보</a>
+                    <ul class="ham_submenu">
+                        <li><a href="#">프랜차이즈 안내</a></li>
+                        <li><a href="#">가맹 F&Q</a></li>
+                        <li><a href="#">가맹신청·문의</a></li>
+                        <li><a href="#">지사안내</a></li>
+                        <li><a href="#">사업설명회</a></li>
+                    </ul>
+            </li>
+        </ul>
+
+        <div class="ham_close">
+            <span class="material-symbols-rounded">
+                close
+                </span>
+        </div>
+        
+    </div>
+
+
+
+
+
+
+
+
+
+    <!-- SECTION 2 썹픽-->
+    <section id="subpick">
+
+        <div class="subpick_i">
+            <!-- 썹픽_섹션타이틀 -->
+            <div class="section_tit" data-aos="fade-down">
+                <h3>Subpick Menu</h3>
+                <p>맛있는 조합을 쉽고 편하게 즐겨보세요!</p>
+            </div>
+
+            <!-- 썹픽_필터 -->
+            <div class="subpick_filter">
+                <ul>
+                    <li class="active" data-aos="fade-up" data-aos-delay="50">샌드위치</li>
+                    <li data-aos="fade-up" data-aos-delay="100">랩·기타</li>
+                    <li data-aos="fade-up" data-aos-delay="150">샐러드</li>
+                    <li data-aos="fade-up" data-aos-delay="200">아침메뉴</li>
+                </ul>
+            </div>
+
+            <!-- 썹픽_아이템 -->
+            <div class="menu-slider-wrapper">
+
+                <!-- 슬라이더 wrapper -->
+                 <div class="swiper menuSwiper">
+                    <!-- 썹픽_아이템 wrap -->
+                <div class="swiper-wrapper" data-aos="fade-right">
+
+                    <!-- 아이템 1_에그마요 -->
+                    <div class="swiper-slide">
+                        <!-- 기본상태 -->
+                        <div class="menu-card">
+                            <figure><img src="./imges/sandwich/에그마요.png" alt="eggmayo"></figure>
+                            <h3>에그마요</h3>
+                        </div>
+
+                        <!-- 활성화 -->
+                        <div class="sp_item active">
+                            <div class="active_wrap">
+                                <div class="labelbox">
+                                    <div class="label hot">HOT</div>
+                                    <div class="label new">NEW</div>
+                                    <div class="label sale">SALE</div>
+                                </div>
+                                <h4>에그마요</h4>
+                                <p>부드러운 달걀과 고소한 마요네즈가 만나<br>더 부드러운 스테디셀러</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 아이템 2_이탈리안비엠티 -->
+                    <div class="swiper-slide">
+                        <!-- 기본상태 -->
+                        <div class="menu-card">
+                            <figure><img src="./imges/sandwich/이탈리안비엠티.png" alt="bmt"></figure>
+                            <h3>이탈리안 비엠티</h3>
+                        </div>
+
+                        <!-- 활성화 -->
+                        <div class="sp_item active">
+                            <div class="active_wrap">
+                                <div class="labelbox">
+                                    <div class="label hot">HOT</div>
+                                    <div class="label sale">SALE</div>
+                                </div>
+                                <h4>이탈리안 비엠티</h4>
+                                <p>페퍼로니, 살라미 그리고 햄이 만들어내는 최상의 조화!<br>전세계가 사랑하는 써브웨이의 베스트셀러!<br>Biggest Meatiest
+                                    Tastiest,
+                                    its’ B.M.T.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 아이템 3_토시비프 -->
+                    <div class="swiper-slide">
+                        <!-- 기본상태 -->
+                        <div class="menu-card">
+                            <figure><img src="./imges/sandwich/토시비프.png" alt="Toshi"></figure>
+                            <h3>토시비프</h3>
+                        </div>
+
+                        <!-- 활성화 -->
+                        <div class="sp_item active">
+                            <div class="active_wrap">
+                                <div class="labelbox">
+                                    <div class="label hot">HOT</div>
+                                    <div class="label new">NEW</div>
+                                </div>
+                                <h4>토시비프</h4>
+                                <p>슬라이스된 토시살에 써브웨이만의 페퍼시즈닝을 더해<br>밸런스를 잡아 맛과 식감 모두 살린 샌드위치</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 아이템_4 토시비프&New머쉬룸 -->
+                    <div class="swiper-slide">
+                        <!-- 기본상태 -->
+                        <div class="menu-card">
+                            <figure><img src="./imges/sandwich/토시비프&New머쉬룸.png" alt="ToshiMush"></figure>
+                            <h3>토시비프&New머쉬룸</h3>
+                        </div>
+
+                        <!-- 활성화 -->
+                        <div class="sp_item active">
+                            <div class="active_wrap">
+                                <div class="labelbox">
+                                    <div class="label hot">HOT</div>
+                                    <div class="label new">NEW</div>
+                                </div>
+                                <h4>토시비프&New머쉬룸</h4>
+                                <p>페퍼시즈닝을 더한 슬라이스 토시살과 업그레이드 된<br>양송이 버섯, 식감은 더 쫄깃하게, 맛은 더 풍성하게</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 아이템 5_터키베이컨아보카도 -->
+                    <div class="swiper-slide">
+                        <!-- 기본상태 -->
+                        <div class="menu-card">
+                            <figure><img src="./imges/sandwich/터키베이컨아보카도.png" alt="turkeyBA"></figure>
+                            <h3>터키 베이컨 아보카도</h3>
+                        </div>
+
+                        <!-- 활성화 -->
+                        <div class="sp_item active">
+                            <div class="active_wrap">
+                                <div class="labelbox">
+                                    <div class="label hot">HOT</div>
+                                    <div class="label sale">SALE</div>
+                                </div>
+                                <h4>터키 베이컨 아보카도</h4>
+                                <p>건강하고 담백한 오리지날 터키에<br>베이컨과 아보카도로 풍미가득 맛도 가득</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 아이템 6_비엘티 -->
+                    <div class="swiper-slide">
+                        <!-- 기본상태 -->
+                        <div class="menu-card">
+                            <figure><img src="./imges/sandwich/비엘티.png" alt="blt"></figure>
+                            <h3>비엘티</h3>
+                        </div>
+
+                        <!-- 활성화 -->
+                        <div class="sp_item active">
+                            <div class="active_wrap">
+                                <div class="labelbox">
+                                    <div class="label hot">HOT</div>
+                                    <div class="label sale">SALE</div>
+                                </div>
+                                <h4>비엘티</h4>
+                                <p>오리지널 아메리칸 스타일 베이컨의<br>풍미와 바삭함 그대로</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <!-- //썹픽_아이템 wrap -->
+
+                <!-- 좌우 네비게이션 버튼 -->
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+
+                <!-- 썹픽_아이템 버튼 -->
+                <!-- <div class="sp_item_btn_wrap">
+                    <button type="button" class="sp_item_btn left">
+                        <span class="material-symbols-rounded">
+                            chevron_left
+                        </span>
+                    </button>
+                    <button type="button" class="sp_item_btn right">
+                        <span class="material-symbols-rounded">
+                            chevron_right
+                        </span>
+                    </button>
+                </div> -->
+                <!-- 썹픽_아이템 //버튼 -->
+                 </div>
+
+            </div>
+        </div>
+
+    </section>
+    <!-- //SECTION 2 썹픽-->
+
+
+
+
+
+
+
+    <!-- SECTION 3 howto -->
+    <section id="howto">
+
+        <div class="howto_i">
+            <!-- howto_섹션타이틀 -->
+            <div class="section_tit" data-aos="fade-down">
+                <h3>How to Order</h3>
+                <p>내 취향대로 즐기는 써브웨이 샌드위치</p>
+            </div>
+
+
+            <!-- howto_버튼 -->
+            <div class="howto_btn_wrap">
+                <button type="button" class="howto_btn left">
+                    <span class="material-symbols-rounded">
+                        chevron_left
+                    </span>
+                </button>
+                <button type="button" class="howto_btn right">
+                    <span class="material-symbols-rounded">
+                        chevron_right
+                    </span>
+                </button>
+            </div>
+            <!-- //howto_버튼 -->
+
+
+            <!-- howto 컨텐츠 wrap -->
+            <div class="howto_con_wrap" data-aos="fade-up">
+
+                <!-- howto 텍스트 -->
+                <div class="howto_txt">
+                    <!-- 스텝 1 -->
+                    <div class="step step1">
+                        <h4>step 1.</h4>
+                        <h3>메뉴를 선택하세요</h3>
+                        <p>샌드위치(15cm 또는 30cm)와<br>샐러드 중 선택 가능합니다.</p>
+                    </div>
+
+                    <!-- 스텝 2 -->
+                    <div class="step step2">
+                        <h4>step 2.</h4>
+                        <h3>빵 선택 <span class="subtxt">(샐러드 선택 시 제외)</span></h3>
+                        <p>샌드위치(15cm 또는 30cm)와<br>샐러드 중 선택 가능합니다.</p>
+                    </div>
+
+                    <!-- 스텝 3 -->
+                    <div class="step step3">
+                        <h4>step 3.</h4>
+                        <h3>야채&소스 선택</h3>
+                        <p>나만의 스타일을 완성하는 단계!<br>원하지 않는 야채는 빼고 좋아하는 야채는 더하세요.<br>오늘의 기분에 맞는 소스를 선택해주세요.</p>
+                    </div>
+
+                    <!-- 스텝 4 -->
+                    <div class="step step4">
+                        <h4>step 4.</h4>
+                        <h3>추가토핑 선택</h3>
+                        <p>나만의 메뉴를 더욱 풍성하게 즐기세요.</p>
+                    </div>
+
+                    <!-- 스텝 5 -->
+                    <div class="step step5">
+                        <h4>step 5.</h4>
+                        <h3>세트 선택</h3>
+                        <p>세트로 구매하시면 할인혜택을 <br>받으실 수 있습니다. 세트로 <br>더욱 든든하고 알차게 즐기세요.</p>
+                    </div>
+                </div>
+
+
+                <!-- howto 슬라이드 -->
+                <div class="howto_s_wrap">
+                    <figure class="ht_slide">
+                        <img src="./imges/order01.png" alt="order01">
+                    </figure>
+                    <figure class="ht_slide">
+                        <img src="./imges/order02.png" alt="order02">
+                    </figure>
+                    <figure class="ht_slide">
+                        <img src="./imges/order03.png" alt="order03">
+                    </figure>
+                    <figure class="ht_slide">
+                        <img src="./imges/order04.png" alt="order04">
+                    </figure>
+                    <figure class="ht_slide">
+                        <img src="./imges/order05.png" alt="order05">
+                    </figure>
+                </div>
+
+            </div>
+            <!-- //howto 컨텐츠 wrap -->
+        </div>
+
+    </section>
+    <!-- //SECTION 3 howto -->
+
+
+
+
+
+
+    <!-- SECTION 4  브랜드스토리 -->
+    <section id="brand">
+
+
+        <div class="brand_i">
+            <!-- 브랜드스토리 섹션타이틀 -->
+            <div class="section_tit" data-aos="fade-down">
+                <h3>Brand Story</h3>
+                <p>신선한 재료로 맛있게 만들어 온 이야기</p>
+            </div>
+
+
+            <!-- 브랜드스토리 컨텐츠 -->
+            <div class="brand_con">
+                <figure data-aos="fade-right" data-aos-delay="200"><img src="./imges/brand1.jpg" alt="brand1"></figure>
+                <div class="brand_txt" data-aos="fade-up">
+                    <h4>Search for Better</h4>
+                    <div class="b_go">
+                        <h3>50년 역사를 가진 No.1 프랜차이즈의 성장기</h3>
+                        <a href="#">
+                            <span class="material-symbols-rounded">arrow_forward</span>
+                        </a>
+                    </div>
+                </div>
+                <figure data-aos="fade-left" data-aos-delay="200"><img src="./imges/brand2.jpg" alt="brand2"></figure>
+                <figure data-aos="fade-left" data-aos-delay="400"><img src="./imges/brand3.jpg" alt="brand3"></figure>
+            </div>
+        </div>
+
+    </section>
+    <!-- //SECTION 4 브랜드스토리 -->
+
+
+
+
+
+    <!-- SECTION 5 광고영상 무비 -->
+    <section id="movie" data-aos="fade-up">
+        <div class="movie_i">
+
+            <!-- 광고영상 무비 섹션타이틀 -->
+            <div class="section_tit" data-aos="fade-down">
+                <h3>Subway Movie</h3>
+                <p>샌드위치처럼 꽉 찬 즐거움, 지금 확인해보세요</p>
+            </div>
+
+
+            <!-- 유튜브 연결-->
+            <div class="movie_youtube" data-aos="fade-up">
+                <iframe width="950" height="534" src="https://www.youtube.com/embed/L-hoZsXNpGQ"
+                    title="[써브웨이] 앱 주문이 쌓이니 썹 포인트 쌓이네!" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+                <!-- 더 많은 영상 -->
+                <div class="more">
+                    <a href="https://www.youtube.com/@Subwaykr/videos" class="more_video">
+                        더 많은 영상 보러가기
+                    </a>
+                    <a href="https://www.youtube.com/@Subwaykr/videos">
+                        <span class="material-symbols-rounded">
+                            chevron_right
+                        </span>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+    <!-- //SECTION 5 광고영상 무비 -->
+
+
+
+
+
+    <!-- SECTION 6 뉴스 -->
+    <section id="news">
+
+        <div class="news_i">
+            <!-- 뉴스 섹션타이틀 -->
+            <div class="section_tit" data-aos="fade-down">
+                <h3>What's New</h3>
+                <p>써브웨이의 다양한 소식을 빠르게 전달해드려요</p>
+            </div>
+
+            <!-- 뉴스 컨텐츠 -->
+            <div class="news_con">
+
+                <!-- 이벤트박스 -->
+                <div class="n_box event" data-aos="fade-right" data-aos-delay="200">
+
+                    <!-- 이벤트타이틀 -->
+                    <div class="n_box_tit">
+                        <a href="#">
+                            <h3>EVENT</h3>
+                            <div class="arrow"><span class="material-symbols-rounded">keyboard_arrow_right</span></div>
+                        </a>
+                    </div>
+
+                    <!-- 이벤트컨텐츠 -->
+                    <div class="e_wrap">
+                        <div class="e_item">
+                            <figure><img src="./imges/event_1.png" alt="event_1" class="event_1"></figure>
+                            <p>손주문 선주문 <br> 써브웨이 앱</p>
+                        </div>
+                        <div class="e_item">
+                            <figure><img src="./imges/event_2.png" alt="event_2" class="event_2"></figure>
+                            <p>오늘의 수프로 <br> 더욱 풍성하게!</p>
+                        </div>
+                        <div class="e_item">
+                            <figure><img src="./imges/event_3.png" alt="event_3" class="event_3"></figure>
+                            <p>써브웨이가 함께하는 <br> JTBC 드라마 '마이유스'</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- 공지사항박스 -->
+                <div class="n_box notice" data-aos="fade-left" data-aos-delay="200">
+
+                    <!-- 공지사항타이틀 -->
+                    <div class="n_box_tit">
+                        <a href="#">
+                            <h3>NOTICE</h3>
+                            <div class="arrow"><span class="material-symbols-rounded">keyboard_arrow_right</span></div>
+                        </a>
+                    </div>
+
+                    <!-- 공지사항컨텐츠 -->
+                    <ul class="notice_list">
+                        <li><a href="#">
+                                <div class="nl_tit">
+                                    <strong>썹 카드 유효기간 및 연장 안내</strong>
+                                    <span class="date">25.10.28</span>
+                                </div>
+                                <span class="material-symbols-rounded">
+                                    arrow_forward
+                                </span>
+                            </a>
+                        </li>
+                        <li><a href="#">
+                                <div class="nl_tit">
+                                    <strong>써브웨이 이용약관 외 개정 안내</strong>
+                                    <span class="date">25.09.09</span>
+                                </div>
+                                <span class="material-symbols-rounded">
+                                    arrow_forward
+                                </span>
+                            </a>
+                        </li>
+                        <li><a href="#">
+                                <div class="nl_tit">
+                                    <strong>썹 카드(구 써브카드) 유효기간 관련 안내</strong>
+                                    <span class="date">25.08.22</span>
+                                </div>
+                                <span class="material-symbols-rounded">
+                                    arrow_forward
+                                </span>
+                            </a>
+                        </li>
+                        <li><a href="#">
+                                <div class="nl_tit">
+                                    <strong>개인정보 취급방침 개정 안내</strong>
+                                    <span class="date">25.07.23</span>
+                                </div>
+                                <span class="material-symbols-rounded">
+                                    arrow_forward
+                                </span>
+                            </a>
+                        </li>
+                    </ul>
+
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <!-- //SECTION 6 뉴스 -->
+
+
+
+
+    <!-- 푸터 -->
+    <footer>
+
+        <div class="footer_i">
+
+            <!-- 로고 / 카피 -->
+            <div class="f_logo">
+                <a href="./index.html"><img src="./imges/Subway-Logo.png" alt="f_logo"></a>
+                <p>SUBWAY® is a Registered Trademark of Subway IP LLC. <br>© 2021 Subway IP LLC. All Rights Reserved.
+                </p>
+            </div>
+
+            <!-- 인포 -->
+            <ul class="fnb">
+                <li class="fnb_tit">
+                    <p>Info</p>
+                    <ul class="fnb_sub">
+                        <li>서울시 서초구 강남대로 535 프린스빌딩 15층</li>
+                        <li>대표 | INSOO CHO(인수조)</li>
+                        <li>전화 | 02-797-5036</li>
+                        <li>사업자등록번호 | 101-84-04143</li>
+                    </ul>
+                </li>
+            </ul>
+
+            <!-- 약관 -->
+            <ul class="fnb">
+                <li class="fnb_tit">
+                    <p>Policy</p>
+                    <ul class="fnb_sub">
+                        <li><a href="#">이용약관</a></li>
+                        <li><a href="#">개인정보처리방침</a></li>
+                        <li><a href="#">썹 카드&썹 포인트 이용약관</a></li>
+                        <li><a href="#">점주관리자</a></li>
+                    </ul>
+                </li>
+            </ul>
+
+            <!-- 가이드 -->
+            <ul class="fnb g_fnb">
+                <li class="fnb_tit">
+                    <p>Guide</p>
+                    <ul class="fnb_sub row guide">
+                        <li>
+                            <a href="#">
+                                <div class="fnb_sub_tit">
+                                    <span class="material-symbols-rounded guideicon">sms</span>
+                                    <span class="fst">고객문의</span>
+                                </div>
+                                <span class="txt">자주하는 질문 / 1:1문의</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <div class="fnb_sub_tit">
+                                    <span class="material-symbols-rounded guideicon">storefront</span>
+                                    <span class="fst">프랜차이즈</span>
+                                </div>
+                                <span class="txt">개설절차 / 투자비용정보</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <div class="fnb_sub_tit">
+                                    <span class="material-symbols-rounded guideicon">distance</span>
+                                    <span class="fst">지사안내</span>
+                                </div>
+                                <span class="txt">수도권 / 지방 지사정보</span>
+                            </a>
+                        </li>
+                    </ul>
+                </li>
+            </ul>
+
+            <!-- 소셜미디어 -->
+            <ul class="fnb">
+                <li class="fnb_tit">
+                    <p>SNS</p>
+                    <ul class="fnb_sub row sns">
+                        <li><a href="#"><i class="fa-brands fa-instagram snsicon"></i></a></li>
+                        <li><a href="#"><i class="fa-brands fa-facebook-f snsicon"></i></a></li>
+                    </ul>
+                </li>
+            </ul>
+
+        </div>
+
+        <div class="footer_bg">
+            <img src="./imges/footer_bg_logo.png" alt="footer_bg">
+        </div>
+
+    </footer>
+    <!-- //푸터 -->
+
+
+
+    <!-- 썹픽 슬라이드 js -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        // Swiper 슬라이더 초기화
+        new Swiper('.menuSwiper', {
+            slidesPerView: 1,           // 기본: 1개씩 보이기 (모바일)
+            spaceBetween: 30,           // 슬라이드 간격
+            slidesPerGroup: 1,          // 1개씩 이동
+            loop: true,                 // 무한 루프
+
+            // 좌우 네비게이션 버튼
+            navigation: {
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev',
+            },
+
+            // 반응형 설정
+            breakpoints: {
+                480: {                  // 480px 이상
+                    slidesPerView: 2,
+                },
+                768: {                  // 768px 이상 (태블릿)
+                    slidesPerView: 3,
+                },
+                1024: {                 // 1024px 이상 (데스크탑)
+                    slidesPerView: 4.5,
+                }
+            }
+        });
+    </script>
+
+</body>
+
+</html>

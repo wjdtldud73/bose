@@ -1,0 +1,188 @@
+
+
+@media (max-width:375px) {
+
+    html {
+        font-size: 16px;
+    }
+
+    :root {
+        --maxWidth: 343px;
+        --maincolor: #009132;
+        --subcolor: #85C441;
+        --itembgcolor: rgba(133, 196, 65, .1);
+        --gs1: #292929;
+        --gs2: #666666;
+        --gs3: #9F9F9F;
+        --gs4: #D9D9D9;
+        --gs5: #F2F2F2;
+    }
+
+
+
+
+
+
+
+    /* 햄버거 클릭시 폰트수정 */
+    .ham_menu .ham_mainmenu {
+        margin-top: 0;
+    }
+
+    .ham_menu .ham_mainmenu .ham_m_tit>a {
+        font-size: 1rem;
+    }
+
+    .ham_menu .ham_mainmenu .ham_submenu {
+        margin: 16px 0;
+        margin-top: 12px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+        font-size: .85rem;
+        font-weight: 500;
+    }
+
+
+
+
+
+
+    /* SECTION 1 hero 슬라이드 */
+    .slide {
+        height: 90vh;
+    }
+
+    /* 슬라이드 폰트 수정 */
+    .s_wrap .s_txt{
+        margin-top: 10rem;
+    }
+    .s_wrap .s_txt h2 {
+        font-size: 2.5rem;
+    }
+    .s_wrap .s_txt h3 {
+        font-size: 1.25rem;
+    }
+    .s_wrap .s_txt p {
+        font-size: 1rem;
+    }
+
+
+
+
+
+
+
+
+    /* 섹션타이틀 */
+    .section_tit {
+        margin-top: 6rem;
+        margin-bottom: 3rem;
+    }
+
+    .section_tit h3 {
+        font-family: "sb_m";
+        font-size: 2rem;
+        letter-spacing: -1.5px;
+        margin-bottom: .7rem;
+    }
+
+    .section_tit p {
+        font-size: 1rem;
+        font-weight: 500;
+    }
+    
+
+
+
+
+
+    /* 썹픽_아이템 버튼 */
+    /* .subpick_itembox .sp_item_btn_wrap {
+        width: calc(((100% - var(--maxWidth)) / 4) + var(--maxWidth));
+    }
+    .subpick_itembox .sp_item_btn_wrap .sp_item_btn{
+    width: 3rem;
+    height: 3rem;
+    border-radius: 100%;
+    background-color: var(--gs1);
+    color: var(--gs4);
+}
+.subpick_itembox .sp_item_btn_wrap .sp_item_btn span{
+    font-size: 2rem;
+}
+/* 썹픽 필터 */
+/* .subpick_i .subpick_filter{
+    margin: auto;
+    margin-bottom: 3rem;
+}
+.subpick_i .subpick_filter ul{
+    display: flex;
+    gap: 8px;
+}
+.subpick_i .subpick_filter ul li{
+    width: 4.5rem;
+    height: 2rem;
+    font-size: .85rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    border: 1px solid var(--gs4);
+    background-color: #fff;
+    color: var(--gs2);
+    cursor: pointer;
+}  */
+
+
+
+
+    /* howto 텍스트 */
+    #howto .howto_i .howto_con_wrap .howto_txt{
+        margin: 2rem 0;
+        margin-bottom: 1rem;
+    }
+    #howto .howto_i .howto_con_wrap .howto_txt .step h4{
+        font-size: 1.2rem;
+    }
+    #howto .howto_i .howto_con_wrap .howto_txt .step h3{
+        font-size: 1.5rem;
+    }
+    #howto .howto_i .howto_con_wrap .howto_txt .step p{
+        font-size: 1rem;
+    }
+
+
+
+
+    /* 브랜드스토리 컨텐츠 */
+    #brand .brand_i .brand_con{
+        display: block;
+        grid-template-columns: none;
+    }
+    /* 브랜드스토리 컨텐츠 텍스트 */
+    #brand .brand_i .brand_con .brand_txt h3{
+        font-size: 1.2rem;
+    }
+
+
+
+
+
+    /* 공지사항 폰트크기 */
+    .n_box.notice .notice_list a strong {
+        font-size: 1rem;
+        font-weight: 500;
+    }
+    .n_box.notice .notice_list a .date {
+        font-size: .9rem;
+    }
+    /* 공지사항 화살표 간격 */
+    .n_box.notice .notice_list a{
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+
+}

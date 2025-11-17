@@ -1,0 +1,91 @@
+@media (max-width:1200px) {
+
+    html {
+        font-size: 14px;
+    }
+
+    :root {
+        --maxWidth: 1024px;
+        --maincolor: #009132;
+        --subcolor: #85C441;
+        --itembgcolor: rgba(133, 196, 65, .1);
+        --gs1: #292929;
+        --gs2: #666666;
+        --gs3: #9F9F9F;
+        --gs4: #D9D9D9;
+        --gs5: #F2F2F2;
+    }
+
+
+
+
+
+    /* 헤더 로고사이즈 */
+    header h1 a img{
+        width: 80%;
+    }
+
+
+
+    /* 슬라이드 이미지 변경 */
+    .s_wrap .slide.s1 {
+        background-image: url(../../imges/tablet_banner1.jpg);
+    }
+
+    .s_wrap .slide.s2 {
+        background-image: url(../../imges/tablet_banner2.jpg);
+    }
+
+    .s_wrap .slide.s3 {
+        background-image: url(../../imges/tablet_banner3.jpg);
+    }
+
+    /* 썹픽 버튼 간격 */
+    .subpick_itembox .sp_item_btn_wrap {
+        width: 35rem;
+        padding: 0 1.5rem;
+        position: absolute;
+        display: flex;
+        justify-content: space-between;
+    }
+
+    /* 햄버거 */
+    .ham {
+        display: block;
+    }
+
+    header .header_i nav {
+        display: none;
+    }
+
+    header .user {
+        display: none;
+    }
+
+    header .search {
+        display: none;
+    }
+
+
+    /* howto 슬라이드 */
+    #howto .howto_i .howto_con_wrap .howto_s_wrap .ht_slide img {
+        min-width: 36rem;
+    }
+
+    
+
+    /* 브랜드스토리 컨텐츠 */
+    #brand .brand_i .brand_con {
+        width: 110%;
+        display: grid;
+        grid-template-columns: repeat(3, 2fr);
+        gap: 12px;
+    }
+
+    #brand .brand_i .brand_con figure:last-child {
+        display: none;
+    }
+
+
+
+}

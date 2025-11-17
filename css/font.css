@@ -1,0 +1,19 @@
+@font-face {
+    font-family: sb_b;
+    src: url(../font/SB\ 어그로\ B.ttf);
+}
+@font-face {
+    font-family: sb_m;
+    src:  url(../font/SB\ 어그로\ M.ttf);
+}
+@font-face {
+    font-family: sb_l;
+    src: url(../font/SB\ 어그로\ L.ttf);
+}
+
+
+
+@font-face {
+    font-family: preten;
+    src: url(../font/PretendardVariable.woff2);
+}
